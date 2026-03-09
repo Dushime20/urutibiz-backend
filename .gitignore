@@ -61,9 +61,6 @@ jspm_packages/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -122,7 +119,6 @@ uploads/
 *.sqlite3
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -155,3 +151,4 @@ __pycache__/
 venv/
 env/
 ENV/
+config.bat

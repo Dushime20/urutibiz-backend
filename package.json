@@ -4,9 +4,9 @@
   "description": "UrutiBiz Backend API - A comprehensive booking and service management platform",
   "main": "dist/server.js",
   "scripts": {
-    "build": "tsc && tsc-alias",
-    "start": "node -r tsconfig-paths/register dist/server.js",
-    "dev": "ts-node-dev --respawn --transpile-only -r tsconfig-paths/register src/server.ts",
+    "build": "node init && tsc && tsc-alias",
+    "start": "node init && node -r tsconfig-paths/register dist/server.js",
+    "dev": "node init && ts-node-dev --respawn --transpile-only -r tsconfig-paths/register src/server.ts",
     "test": "jest --watchAll",
     "test:ci": "jest --ci --coverage",
     "test:watch": "jest --watch",
